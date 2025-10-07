@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQ Biz Point - Our Works</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo1.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo1.png" alt="IQBiz Point" class="logo-img">
+                <span class="logo-text">IQ Biz Point</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link">Home</a>
+                
+                <a href="visits.html" class="nav-link">Visits</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+                
+                
+            </nav>
+
+            <!-- Right Side -->
+            <div class="header-right">
+                <!-- Social Links -->
+                <div class="social-links">
+                    <div class="social-item">
+                        <a href="https://youtube.com" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <div class="social-tooltip">YouTube</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://facebook.com" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <div class="social-tooltip">Facebook</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://instagram.com" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <div class="social-tooltip">Instagram</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://tiktok.com" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <div class="social-tooltip">TikTok</div>
+                    </div>
+                </div>
+                
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="mobile-menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="index.html" class="nav-link-mobile">Home</a>
+            
+            <a href="visits.html" class="nav-link-mobile">Visits</a>
+            <a href="events.html" class="nav-link-mobile">Events</a>
+            <a href="about.html" class="nav-link-mobile">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="page-hero">
+                <h1 class="page-title">Our Works</h1>
+                <p class="page-description">
+                    Explore our portfolio of creative projects and innovative solutions.
+                    Each project represents our commitment to excellence and creativity.
+                </p>
+            </div>
+
+            <!-- Works Grid -->
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="E-commerce Platform">
+                        <div class="work-overlay">
+                            <a href="https://web.facebook.com/Vidushanisalsasmitha" class="work-btn">
+                                View Project
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="work-category">Web Development</div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">E-commerce Platform</h3>
+                        <p class="work-description">A modern e-commerce solution built with React and Node.js</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Mobile App Design">
+                        <div class="work-overlay">
+                            <button class="work-btn">
+                                View Project
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                        <div class="work-category">UI/UX Design</div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">Mobile App Design</h3>
+                        <p class="work-description">User-friendly mobile application design for productivity</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Brand Identity System">
+                        <div class="work-overlay">
+                            <button class="work-btn">
+                                View Project
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                        <div class="work-category">Branding</div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">Brand Identity System</h3>
+                        <p class="work-description">Complete brand identity and visual system for tech startup</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-section">
+                <div class="cta-card">
+                    <h2 class="cta-title">Have a Project in Mind?</h2>
+                    <p class="cta-description">
+                        We'd love to hear about your project and discuss how we can help bring your ideas to life.
+                    </p>
+                    <button class="cta-btn">Get in Touch</button>
+                    <link href="https://web.facebook.com/Vidushanisalsasmitha" class="cta-btn"></link>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

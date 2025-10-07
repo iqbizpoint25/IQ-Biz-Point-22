@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQ Biz Point - Post</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo1.png">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo1.png" alt="IQBiz Point" class="logo-img">
+                <span class="logo-text">IQ Biz Point</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link">Home</a>
+                
+                <a href="visits.html" class="nav-link">Visits</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+
+            <!-- Right Side -->
+            <div class="header-right">
+                <!-- Social Links -->
+                <div class="social-links">
+                    <div class="social-item">
+                        <a href="https://youtube.com" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <div class="social-tooltip">YouTube</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://facebook.com" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <div class="social-tooltip">Facebook</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://instagram.com" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <div class="social-tooltip">Instagram</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://tiktok.com" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <div class="social-tooltip">TikTok</div>
+                    </div>
+                </div>
+                
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="mobile-menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="index.html" class="nav-link-mobile">Home</a>
+            
+            
+            <a href="events.html" class="nav-link-mobile">Events</a>
+            <a href="visits.html" class="nav-link-mobile">Visits</a>
+            <a href="about.html" class="nav-link-mobile">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="blog-post-container">
+            <!-- Back Button -->
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Back to Articles
+            </a>
+
+            <!-- Article Content -->
+            <article class="blog-post" id="blogPostContent">
+                <!-- Gallery Slider -->
+                <div class="post-image-slider" id="postImageSlider">
+                    <!-- Images will be loaded by JavaScript -->
+                </div>
+                <!-- Content will be loaded by JavaScript -->
+            </article>
+
+            <!-- Comments Section -->
+            <section class="comments-section">
+                <h2 class="comments-title">Comments (<span id="commentsCount">0</span>)</h2>
+                
+                <!-- Existing Comments -->
+                <div class="comments-list" id="commentsList">
+                    <!-- Comments will be loaded by JavaScript -->
+                </div>
+
+                <!-- Add Comment Form -->
+                <div class="comment-form-card">
+                    <h3 class="comment-form-title">Leave a Comment</h3>
+                    <form class="comment-form" onsubmit="addComment(event)">
+                        <div class="form-group">
+                            <label for="commenter-name">Your Name</label>
+                            <input type="text" id="commenter-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="comment-text">Your Comment</label>
+                            <textarea id="comment-text" rows="4" placeholder="Share your thoughts..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Post Comment
+                        </button>
+                    </form>
+                </div>
+            </section>
+            
+     
+
+            
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Load blog post content when page loads
+        window.addEventListener('DOMContentLoaded', loadBlogPost);
+    </script>
+</body>
+</html>

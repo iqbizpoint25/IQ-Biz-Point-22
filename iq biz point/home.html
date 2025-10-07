@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQ Biz Point - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo1.png">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+          <a href="index.html" class="logo">
+                <img src="images/logo1.png" alt="IQBiz Point" class="logo-img">
+                <span class="logo-text">IQ Biz Point</span>
+            </a>
+</a>
+
+         </a>
+
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="home.html" class="nav-link active">Home</a>
+                
+                <a href="visits.html" class="nav-link">Visits</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+
+                
+            </nav>
+
+            <!-- Right Side -->
+            <div class="header-right">
+                <!-- Social Links -->
+                <div class="social-links">
+                    <div class="social-item">
+                        <a href="https://youtube.com/@iqbizpoint?si=04JD1yDRIO9viuyD" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <div class="social-tooltip">YouTube</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://www.facebook.com/share/1CYfZxWnM9/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <div class="social-tooltip">Facebook</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://www.instagram.com/iqbizpoint25?igsh=MXdxbjJ4M3Nyc25ieQ==" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <div class="social-tooltip">Instagram</div>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://www.tiktok.com/@iq.biz.point?_t=ZS-8zLBGNX1qEu&_r=1" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <div class="social-tooltip">TikTok</div>
+                    </div>
+                </div>
+                
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="mobile-menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="home.html" class="nav-link-mobile active">Home</a>
+            
+            <a href="visits.html" class="nav-link-mobile">Visits</a>
+            <a href="events.html" class="nav-link-mobile">Events</a>
+            <a href="about.html" class="nav-link-mobile">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Welcome to <span class="hero-highlight">IQ Biz Point</span>
+                </h1>
+                <p class="hero-description">To create an entrepreneur for their own stability in addition to education</p>
+            </div>
+        </section>
+
+        <!-- Blog Posts Section -->
+        <section class="blog-section">
+            <div class="container">
+                <h2 class="section-title">Updates</h2>
+                
+                <div class="blog-grid" id="blogGrid">
+                    <!-- Blog posts will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Updated</h2>
+                <p class="newsletter-description">
+                    Subscribe to our newsletter and never miss our latest articles and updates.
+                </p>
+                <div><a href="https://youtube.com/@iqbizpoint?si=04JD1yDRIO9viuyD" class="cta-btn">Subscribe</a>
+                </div><br>
+                <div class="newsletter-form">
+                    
+                <p>Website create by</p></div><br>
+                <div><a href="." class="cta-btn">@Vidusha Nisal</a>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
